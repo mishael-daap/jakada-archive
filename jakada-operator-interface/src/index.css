@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --color-base-black: #060a07;
+  --color-base-surface: #0a0e0b;
+  --color-base-card: #111613;
+  --color-signal: #00ff64;
+  --color-signal-dim: rgba(0, 255, 100, 0.5);
+  --color-signal-muted: rgba(0, 255, 100, 0.1);
+  --color-signal-border: rgba(0, 255, 100, 0.25);
+  --color-threat: #ffb800;
+  --color-danger: #ff3b3b;
+  --font-mono: "Share Tech Mono", monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--color-base-black); color: var(--color-signal); font-family: var(--font-mono); }

@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600;700&display=swap");
+
+/* ============================================================
+   JAKADA — CORE DESIGN TOKENS
+   ============================================================ */
+
+@theme {
+  /* Backgrounds */
+  --color-base-black:   #060a07;
+  --color-base-surface: #0a0e0b;
+  --color-base-card:    #111613;
+
+  /* Signal Green — primary interaction color */
+  --color-signal:        #00ff64;
+  --color-signal-dim:    rgba(0, 255, 100, 0.5);
+  --color-signal-muted:  rgba(0, 255, 100, 0.1);
+  --color-signal-border: rgba(0, 255, 100, 0.25);
+
+  /* Secondary accents */
+  --color-threat: #ffb800; /* Amber  */
+  --color-danger: #ff3b3b; /* Red    */
+
+  /* Typography */
+  --font-display: "Rajdhani", sans-serif;
+  --font-mono:    "Share Tech Mono", monospace;
+  --font-sans:    "Rajdhani", system-ui, sans-serif;
+
+  /* Transitions */
+  --transition-ui: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================================
+   BASE STYLES
+   ============================================================ */
+
+body {
+  background-color: var(--color-base-black);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+h4, h5, h6 {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Monospaced utility — system readouts, labels, status text */
+.font-mono, code, pre {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}

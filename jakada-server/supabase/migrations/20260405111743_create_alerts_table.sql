@@ -1,0 +1,16 @@
+CREATE TABLE alerts (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  status TEXT DEFAULT 'pending',
+  lat FLOAT NOT NULL,
+  lng FLOAT NOT NULL,
+  ai_brief TEXT,
+  legitimacy_score INTEGER DEFAULT 0,
+  triggered_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  resolved_at TIMESTAMP WITH TIME ZONE
+);
+
+ALTER TABLE alerts DISABLE ROW LEVEL SECURITY;
+ALTER TABLE alerts REPLICA IDENTITY FULL;
+
+GRANT ALL ON TABLE alerts TO service_role;
